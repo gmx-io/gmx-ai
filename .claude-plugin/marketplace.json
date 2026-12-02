@@ -10,7 +10,7 @@
       "name": "gmx-io",
       "source": "./plugins/gmx-io",
       "description": "Agent skills for trading perpetuals, providing liquidity, and swapping tokens on GMX V2",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "author": {
         "name": "gmx-io"
       },
